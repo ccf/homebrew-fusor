@@ -1,7 +1,7 @@
 class FusorCode < Formula
   desc "Terminal coding agent that delegates work to other models"
   homepage "https://github.com/ccf/fusor-code"
-  version "0.7.0"
+  version "0.8.0"
   license "Apache-2.0"
 
   release = "https://github.com/ccf/fusor-code/releases/download/v#{version}"
@@ -12,17 +12,17 @@ class FusorCode < Formula
   on_macos do
     depends_on arch: :arm64
     url "#{release}/fusor-#{version}-aarch64-apple-darwin.tar.gz"
-    sha256 "1f247b5fd45bbff9b569d57090ac31207dbc522285058ee297cdcf6beb058237"
+    sha256 "d360ac44ba15a4414cd971095304065ff1a4c0ede6710086db0f237a37b4138c"
   end
 
   on_linux do
     on_arm do
       url "#{release}/fusor-#{version}-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "fdb3f41a27514b2d10914ff5171ac89cf284e21d8a7504082312366e3cad7629"
+      sha256 "59e34f0ef8ac96b1e5d9204508b4c66f2265cdefcfd746c44eebaa5018c32d44"
     end
     on_intel do
       url "#{release}/fusor-#{version}-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "72a23e9f671577ab31b55dca6da3fa1bd8a3d4f734e89c4331b70d238f7355f6"
+      sha256 "dc9ed00d6deb584617a145e4cb9fa94a9941e4a6a0b3a15a2b4c328e6ebc3a5b"
     end
   end
 
